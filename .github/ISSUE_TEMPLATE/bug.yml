@@ -1,0 +1,57 @@
+name: Report a bug
+description: The game stops, looks odd, or does something it should not.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Also tell us what you expected instead. You can drop pictures here.
+    validations:
+      required: true
+  - type: textarea
+    id: how
+    attributes:
+      label: What did you do just before?
+      placeholder: "For example: cup, second round in Smögen, 900 Turbo, bad weather, view from the seat"
+  - type: input
+    id: version
+    attributes:
+      label: Version of the game
+      placeholder: 1.0.1
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: Your computer
+      options:
+        - Mac with an Apple chip (M1 or later)
+        - Mac with an Intel processor
+        - Linux
+    validations:
+      required: true
+  - type: input
+    id: details
+    attributes:
+      label: System and graphics card
+      placeholder: "For example: macOS 26.1, or Ubuntu 26.04 with a GeForce RTX 3060"
+    validations:
+      required: true
+  - type: dropdown
+    id: often
+    attributes:
+      label: How often does it happen?
+      options:
+        - Every time
+        - Sometimes
+        - It happened once
+  - type: textarea
+    id: files
+    attributes:
+      label: Report files
+      description: |
+        If the game stopped by itself, attach last_game.txt, last_game_before.txt, crash.txt and last_start.txt.
+        Mac: ~/Library/Application Support/Epic/Saab95/Saved
+        Linux: ~/.config/Epic/Saab95/Saved
+        Reports are public, and the files can contain the user name of your computer. Look through them and remove it first.

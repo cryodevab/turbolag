@@ -1,0 +1,15 @@
+name: Suggest something
+description: A car, a town, a setting, or anything that would make the game better.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: Pictures and links help, above all for a car.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What would be better with it?
