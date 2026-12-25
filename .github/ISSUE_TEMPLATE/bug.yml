@@ -36,7 +36,7 @@ body:
     id: details
     attributes:
       label: System and graphics card
-      placeholder: "For example: macOS 26.1, or Ubuntu 26.04 with a GeForce RTX 3060"
+      placeholder: "For example: Windows 11 with a GeForce RTX 4060, macOS 26.1, or Ubuntu 26.04 with a GeForce RTX 3060"
     validations:
       required: true
   - type: dropdown
@@ -53,6 +53,7 @@ body:
       label: Report files
       description: |
         If the game stopped by itself, attach last_game.txt, last_game_before.txt, crash.txt and last_start.txt.
+        Windows: %LOCALAPPDATA%\Saab95\Saved
         Mac: ~/Library/Application Support/Epic/Saab95/Saved
         Linux: ~/.config/Epic/Saab95/Saved
         Reports are public, and the files can contain the user name of your computer. Look through them and remove it first.
