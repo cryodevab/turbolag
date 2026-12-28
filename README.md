@@ -4,7 +4,7 @@
 
 # Turbolag
 
-**Twenty Saabs. Four real Swedish towns. Free to play.**
+**56 Saabs. Four real Swedish towns. Free to play.**
 
 [Download the game at turbolag.se](https://turbolag.se)
 
