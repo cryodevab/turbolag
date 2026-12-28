@@ -32,9 +32,11 @@ Please [look through the open reports](../../issues) first. If yours is already 
 
 | System | Folder |
 | --- | --- |
-| Windows | `%LOCALAPPDATA%\Saab95\Saved` |
-| Mac | `~/Library/Application Support/Epic/Saab95/Saved` |
-| Linux | `~/.config/Epic/Saab95/Saved` |
+| Windows | `%LOCALAPPDATA%\Turbolag\Saved` |
+| Mac | `~/Library/Application Support/Epic/Turbolag/Saved` |
+| Linux | `~/.config/Epic/Turbolag/Saved` |
+
+In version 1.0.1 and older the folder is called `Saab95` instead of `Turbolag`.
 
 On Windows, press the Windows key and R together and paste the address. On a Mac, choose **Go > Go to Folder** in the Finder and paste it there.
 

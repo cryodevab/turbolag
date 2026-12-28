@@ -18,7 +18,7 @@ body:
     id: version
     attributes:
       label: Version of the game
-      placeholder: 1.0.1
+      placeholder: 1.0.2
     validations:
       required: true
   - type: dropdown
@@ -53,7 +53,8 @@ body:
       label: Report files
       description: |
         If the game stopped by itself, attach last_game.txt, last_game_before.txt, crash.txt and last_start.txt.
-        Windows: %LOCALAPPDATA%\Saab95\Saved
-        Mac: ~/Library/Application Support/Epic/Saab95/Saved
-        Linux: ~/.config/Epic/Saab95/Saved
+        Windows: %LOCALAPPDATA%\Turbolag\Saved
+        Mac: ~/Library/Application Support/Epic/Turbolag/Saved
+        Linux: ~/.config/Epic/Turbolag/Saved
+        In version 1.0.1 and older the folder is called Saab95 instead of Turbolag.
         Reports are public, and the files can contain the user name of your computer. Look through them and remove it first.
