@@ -8,7 +8,7 @@
 
 [Download the game at turbolag.se](https://turbolag.se)
 
-<img src="img/smogen.jpg" alt="A purple Saab 9-5 and a red 9-3 racing on the wooden quay of Smögen in the evening sun">
+<img src="img/smogen.jpg" alt="A purple Saab 9-5 on the wooden quay of Smögen in the evening sun">
 
 </div>
 
@@ -50,7 +50,7 @@ On Windows, press the Windows key and R together and paste the address. On a Mac
 
 | | |
 | --- | --- |
-| ![A red Saab 96 and a yellow Sonett III on ice under northern lights](img/arjeplog.jpg) | ![A dark green Saab 9000 CS between brick houses and yellow trees in Veberöd](img/veberod.jpg) |
+| ![A red Saab 96 V4 on ice under northern lights](img/arjeplog.jpg) | ![A dark green Saab 9000 CS between houses and yellow trees in Veberöd](img/veberod.jpg) |
 
 <div align="center">
 
